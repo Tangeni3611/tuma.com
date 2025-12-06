@@ -1,0 +1,14 @@
+runtime: php
+env: flex
+
+runtime_config:
+  document_root: .
+
+env_variables:
+  MYSQL_USER: "tuma_user"
+  MYSQL_PASSWORD: "StrongPass!2025"
+  MYSQL_DATABASE: "tuma_db"
+  MYSQL_HOST: "/cloudsql/tuma-inc:us-central1:tuma-sql"
+
+beta_settings:
+  cloud_sql_instances: "tuma-inc:us-central1:tuma-sql"
